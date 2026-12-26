@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="monitor-control">
+  <schema id="org.gnome.shell.extensions.monitor-control" path="/org/gnome/shell/extensions/monitor-control/">
+    <key name="primary-monitor" type="s">
+      <default>''</default>
+      <summary>PC screen connector</summary>
+      <description>Connector name (for example DP-1 or eDP-1) treated as the PC screen. Leave empty to auto-detect.</description>
+    </key>
+
+    <key name="secondary-monitor" type="s">
+      <default>''</default>
+      <summary>Secondary screen connector</summary>
+      <description>Connector name (for example HDMI-1) treated as the secondary screen. Leave empty to auto-detect.</description>
+    </key>
+
+    <key name="popup-behavior" type="s">
+      <choices>
+        <choice value="sticky"/>
+        <choice value="hold"/>
+      </choices>
+      <default>'sticky'</default>
+      <summary>Super + P popup behavior</summary>
+      <description>Whether the switcher stays open until you click/press Enter (sticky) or applies when releasing Super (hold).</description>
+    </key>
+
+    <key name="persist-config" type="b">
+      <default>true</default>
+      <summary>Save display configuration permanently</summary>
+      <description>Persist the selected display configuration in Mutter so it is remembered across sessions.</description>
+    </key>
+
+    <key name="saved-monitor-prefs" type="s">
+      <default>'{}'</default>
+      <summary>Cached monitor layout and mode preferences</summary>
+      <description>Internal JSON cache storing per-monitor mode, scale, transform, roles, and extended layout positions.</description>
+    </key>
+  </schema>
+</schemalist>

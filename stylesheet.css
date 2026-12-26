@@ -1,0 +1,37 @@
+.monitor-control-item {
+    min-width: 156px;
+    padding: 16px 14px 12px 14px;
+    spacing: 8px;
+}
+
+.monitor-control-icon {
+    margin-bottom: 4px;
+}
+
+.monitor-control-label {
+    font-size: 1em;
+    font-weight: 700;
+    text-align: center;
+}
+
+.monitor-control-subtitle {
+    font-size: 0.82em;
+    opacity: 0.72;
+    text-align: center;
+}
+
+.monitor-control-subtitle-active {
+    opacity: 0.92;
+}
+
+.monitor-control-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 99px;
+    margin-top: 2px;
+    background-color: transparent;
+}
+
+.monitor-control-dot-active {
+    background-color: -st-accent-color;
+}

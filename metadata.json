@@ -1,0 +1,13 @@
+{
+  "uuid": "monitor-control@local",
+  "name": "Monitor Control",
+  "description": "Adds PC screen only, Mirror, Join Displays, and Secondary screen only options to the Super + P display switcher on GNOME.",
+  "shell-version": [
+    "48",
+    "49",
+    "50",
+    "51"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.monitor-control",
+  "version": 1
+}
